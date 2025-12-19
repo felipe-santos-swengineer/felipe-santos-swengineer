@@ -5,17 +5,6 @@ Busco transformar ideias em experiências digitais bem estruturadas, com foco em
 
 ---
 
-### ⚡ Estatísticas do GitHub
-
-<div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=felipe-santos-swengineer&layout=compact&theme=tokyonight&hide_border=true&hide=maxscript&count_private=true)
-
-
-</div>
-
----
-
 ### 🧠 Tecnologias & Ferramentas
 
 <div align="center">
